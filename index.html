@@ -1,104 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Генератор паролей</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <h1>Личный кабинет ученика</h1>
- <p>Личный кабинет ученика - это страница, где пользователь хранит свои данные, отслеживает обучение и управляет задачами и целями.</p>
- <h2>Профиль пользователя</h2>
- <form>
-<input type="text" placeholder="Введите имя">
-<br><br>
-<input type="text" placeholder="Введите фамилию">
-<br><br>
-<input type="email" placeholder="Введите email">
-<br><br>
-<input type="text" placeholder="Введите город">
-<br><br>
-<textarea rows="5" cols="30" placeholder="Напишите короткий текст о том, почему вы решили изучать программирование и каких результатов хотите добиться."></textarea>
-<br><br>
-<h3>Направление обучения</h3>
-<p>Выберите основное направление</p>
-<select>
-    <option>Веб-разработка</option>
-    <option>Мобильная разработка</option>
-    <option>Backend</option>
-    <option>GameDev</option>
-    <option>Data/Al</option>
-</select>
-<p>Уровень подготовки</p>
-<select>
-    <option>Начальный</option>
-    <option>Средний</option>
-    <option>Продвинутый</option>
-</select>
-<h4>Учебный план</h4>
-<p>Отметьте технологии, которые вы уже знаете:</p>
-<label>
-<input type="radio">
-HTML
-<br>
-<input type="radio">
-CSS
-<br>
-<input type="radio">
-JavaScript
-<br>
-<input type="radio">
-Python
-<br>
-<input type="radio">
-C#
-</label>
- </form>
- <h5>План обучения на неделю</h5>
- <table border="1">
-    <tr>
-        <th>День</th> <th>План</th>
-    </tr>
-    <td>Понедельник</td> <td>Изучение HTML</td>
-</tr>
-    <td>Вторник</td> <td>Практика форм</td>
-</tr>
-    <td>Среда</td> <td>Повторение тегов</td>
-</tr>
-    <td>Четверг</td> <td>Просмотр видеоуроков</td>
-</tr>
-    <td>Четверг</td> <td>Просмотр видеоуроков</td>
-</tr>
-    <td>Пятница</td> <td>Мини-проект</td>
- </table>
- <h6>Задачи на сегодня</h6>
- <ol>
-    <li>Сверстать страницу профиля - в процессе</li>
-    <li>Повторить структуру HTML - выпонено</li>
-    <li>Посмотреть урок по CSS - не начато</li>
- </ol>
- <h1>Статистика</h1>
- <p>Всего задач: ___</p>
- <p>Выполнено: ___</p>
- <p>В процессе: ___</p>
- <p>Не начато: ___</p>
- <h2>Обратная связь</h2>
- <p>Что понравилось в обучении:</p>
- <form>
-    <textarea cols="10" rows="3" placeholder="Введите текст"></textarea>
-    <p>С какими трудностями столкнулся:</p>
-    <textarea cols="10" rows="3" placeholder="Введите текст"></textarea>
-    <h3>Потверждение</h3>
-    <label>
-    <input type="checkbox">
-    Я подтверждаю, что информация заполнена верно
-    <br>
-    <input type="checkbox">
-    Я согласен продолжать обучение
-    </label>
- </form>
- <br>
-    &copy;2026 Учебный проект <<Личный кабинет ученика>>
+    <div class="container">
+        <h1>🔐 Генератор паролей</h1>
+
+        <label>
+            Длина пароля:
+            <input type="number" id="length" value="12" min="4" max="64">
+        </label>
+
+        <label>
+            <input type="checkbox" id="uppercase" checked>
+            Заглавные буквы
+        </label>
+
+        <label>
+            <input type="checkbox" id="numbers" checked>
+            Цифры
+        </label>
+
+        <label>
+            <input type="checkbox" id="symbols">
+            Спецсимволы
+        </label>
+
+        <button onclick="generatePassword()">Сгенерировать</button>
+
+        <input type="text" id="result" readonly placeholder="Тут будет пароль">
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
-      
